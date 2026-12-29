@@ -65,7 +65,7 @@ const CONTENT = {
       names: ['السيولة', 'المدفوعات', 'التحصيل', 'الذمم المدينة', 'الاستثمارات', 'نقاط البيع'],
     },
     project: {
-      tag: 'من أعمالي: Najm AI News', title: 'مركز ذكاء السوق', say: 'أخبار السوق والإفصاحات والمؤشرات في صفحة واحدة',
+      tag: 'من أعمالي الرقمية', title: 'مركز ذكاء السوق', say: 'أخبار السوق والإفصاحات والمؤشرات في صفحة واحدة',
       sources: ['هيئة السوق المالية', 'البنك المركزي السعودي', 'هيئة التأمين', 'الاقتصادية', 'الشرق الأوسط', 'عرب نيوز'],
     },
     seals: {
@@ -130,7 +130,7 @@ const CONTENT = {
       names: ['Liquidity', 'Payments', 'Collections', 'Receivables', 'Investments', 'Point of sale'],
     },
     project: {
-      tag: 'My work: Najm AI News', title: 'Market Intelligence Center', say: 'Market news, disclosures and indices on one page',
+      tag: 'My digital work', title: 'Market Intelligence Center', say: 'Market news, disclosures and indices on one page',
       sources: ['Capital Market Authority', 'Saudi Central Bank', 'Insurance Authority', 'Al Eqtisadiah', 'Asharq Al-Awsat', 'Arab News'],
     },
     seals: {
