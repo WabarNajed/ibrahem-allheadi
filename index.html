@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إبراهيم اللهيدي | Ibrahem Allheadi</title>
+<meta name="description" content="السيرة الذاتية لإبراهيم اللهيدي، من الرياض. The résumé of Ibrahem Allheadi, from Riyadh.">
+<meta name="theme-color" content="#eff2ec">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="إبراهيم اللهيدي | Ibrahem Allheadi">
+<meta property="og:description" content="السيرة الذاتية. Résumé.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-16 -16 32 32'%3E%3Cg fill='none' stroke='%230a7f6a' stroke-width='1.6'%3E%3Cellipse rx='14' ry='6'/%3E%3Cellipse rx='14' ry='6' transform='rotate(45)'/%3E%3Cellipse rx='14' ry='6' transform='rotate(90)'/%3E%3Cellipse rx='14' ry='6' transform='rotate(135)'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Gloock&family=Readex+Pro:wght@400;600&family=Reem+Kufi:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<div id="gate">
+  <button id="pick-ar" type="button" lang="ar" aria-label="العربية"></button>
+  <button id="pick-en" type="button" lang="en" aria-label="English"></button>
+</div>
+
+<header>
+  <button id="other" type="button"></button>
+  <button id="sound" type="button">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500z"/><path class="wave" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/><path class="mute" d="m16 9.500 5 5m0-5-5 5"/></svg>
+  </button>
+  <button id="skip" type="button"></button>
+</header>
+
+<main id="story"></main>
+
+<div id="end">
+  <a id="download" href="Ibrahem-Allheadi-Resume-2026.pdf" download>
+    <span></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-4.500-4.500L12 15l4.500-4.500M5 19.500h14"/></svg>
+  </a>
+  <p id="meta"></p>
+  <nav>
+    <a id="to-email"></a>
+    <a id="to-linkedin" target="_blank" rel="noopener"></a>
+  </nav>
+</div>
+<a id="to-project" target="_blank" rel="noopener"></a>
+<i id="progress" aria-hidden="true"></i>
+
+<script src="js/content.js"></script>
+<script src="js/faces.js"></script>
+<script src="js/shapes.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
