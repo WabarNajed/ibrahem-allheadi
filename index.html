@@ -14,6 +14,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Gloock&family=Readex+Pro:wght@400;600&family=Reem+Kufi:wght@700&display=swap">
 <link rel="stylesheet" href="style.css">
+<style>
+  #developer-credit { margin: 12px 0 0; font-size: 11px; line-height: 1.5; font-weight: 400; color: #93aca2; }
+  #developer-credit [lang="en"], html[lang="en"] #developer-credit [lang="ar"] { display: none; }
+  html[lang="en"] #developer-credit [lang="en"] { display: inline; }
+  @media (max-height: 480px) { #developer-credit { margin-top: 3px; font-size: 10px; } }
+</style>
 </head>
 <body>
 <canvas id="stage" aria-hidden="true"></canvas>
@@ -43,6 +49,7 @@
     <a id="to-email"></a>
     <a id="to-linkedin" target="_blank" rel="noopener"></a>
   </nav>
+  <p id="developer-credit"><span lang="ar">تم التطوير بواسطة إبراهيم اللهيدي</span><span lang="en">Developed by Ibrahem Allheadi</span></p>
 </div>
 <a id="to-project" target="_blank" rel="noopener"></a>
 <i id="progress" aria-hidden="true"></i>
