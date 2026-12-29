@@ -2,7 +2,16 @@
 // كل نصوص الموقع هنا. غيّر أي جملة وحدّث الصفحة.
 // All the words on the site live here. Change any line and reload.
 
-const CV_FILE = 'Ibrahem-Allheadi-Resume-2026.pdf';
+const CV_REQUEST = {
+  ar: {
+    subject: 'طلب السيرة الذاتية - إبراهيم اللهيدي',
+    body: 'مرحبًا إبراهيم،\nيسعدني الاطلاع على سيرتك الذاتية. أرجو تزويدي بنسخة منها.\nشكرًا لك.',
+  },
+  en: {
+    subject: 'CV Request - Ibrahem Allheadi',
+    body: 'Hello Ibrahem,\nI would appreciate a copy of your CV.\nThank you.',
+  },
+};
 
 const LINKS = {
   email: 'mailto:ibrahem.k.aluhydi@gmail.com',
@@ -78,7 +87,7 @@ const CONTENT = {
     },
     end: { title: 'وبقية القصة\nفي السيرة' },
     ui: {
-      download: 'حمّل السيرة الذاتية', meta: 'ملف PDF من صفحتين، بالإنجليزية',
+      download: 'اطلب السيرة الذاتية', meta: 'أرسل طلبًا عبر البريد الإلكتروني',
       email: 'البريد', linkedin: 'لينكدإن', project: 'افتح المشروع',
       other: 'English', skip: 'السيرة', soundOn: 'شغّل الصوت', soundOff: 'أوقف الصوت',
     },
@@ -143,7 +152,7 @@ const CONTENT = {
     },
     end: { title: 'The rest is\nin the résumé' },
     ui: {
-      download: 'Download résumé', meta: 'PDF, two pages',
+      download: 'Request my CV', meta: 'Send a request by email',
       email: 'Email', linkedin: 'LinkedIn', project: 'Open the project',
       other: 'العربية', skip: 'Résumé', soundOn: 'Turn sound on', soundOff: 'Turn sound off',
     },

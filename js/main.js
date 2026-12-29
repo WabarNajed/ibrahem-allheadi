@@ -322,7 +322,8 @@
     $('other').textContent = text.ui.other; $('other').lang = lang === 'ar' ? 'en' : 'ar';
     $('skip').textContent = text.ui.skip;
     nameSound();
-    $('download').href = CV_FILE;
+    const request = CV_REQUEST[lang];
+    $('download').href = LINKS.email + '?subject=' + encodeURIComponent(request.subject) + '&body=' + encodeURIComponent(request.body);
     $('download').querySelector('span').textContent = text.ui.download; $('meta').textContent = text.ui.meta;
     for (const k of Object.keys(LINKS)) { const a = $(`to-${k}`); a.textContent = text.ui[k]; a.href = LINKS[k]; }
 
