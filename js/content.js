@@ -7,7 +7,7 @@ const CV_FILE = 'Ibrahem-Allheadi-Resume-2026.pdf';
 const LINKS = {
   email: 'mailto:ibrahem.k.aluhydi@gmail.com',
   linkedin: 'https://www.linkedin.com/in/ibrahem-allheadi-fmva-4504751aa/',
-  project: 'https://ai-news-najm.vercel.app/',
+  project: 'https://br-market-intelligence.vercel.app/',
 };
 
 // مصادر الصور، من Wikimedia Commons. Where the portraits in faces.js come from:
