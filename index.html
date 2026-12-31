@@ -21,6 +21,18 @@
   #developer-email { display: block; margin-top: 3px; color: inherit; font: inherit; text-decoration: none; direction: ltr; unicode-bidi: isolate; overflow-wrap: anywhere; user-select: text; -webkit-user-select: text; }
   #developer-email:hover, #developer-email:focus-visible { text-decoration: underline; }
   @media (max-height: 480px) { #developer-credit { margin-top: 3px; font-size: 10px; } }
+
+  #cv-mail-choice:not([open]) { display: none; }
+  #cv-mail-choice { box-sizing: border-box; width: min(92vw, 370px); max-width: 92vw; max-height: 90vh; margin: auto; padding: 25px; border: 1px solid #4fd3b044; border-radius: 12px; background: #102522; color: #eff2ec; font: 400 15px/1.6 "Readex Pro", sans-serif; text-align: start; box-shadow: 0 18px 70px #0008; }
+  #cv-mail-choice::backdrop { background: #05100dc7; backdrop-filter: blur(5px); }
+  #cv-mail-choice [lang="en"], html[lang="en"] #cv-mail-choice [lang="ar"] { display: none; }
+  html[lang="en"] #cv-mail-choice [lang="en"] { display: inline; }
+  #cv-mail-choice h2 { margin: 0 0 6px; color: #eff2ec; font: 600 19px/1.5 "Readex Pro", sans-serif; }
+  #cv-mail-choice p { margin: 0 0 18px; color: #a8bcb5; font-size: 13px; }
+  #cv-mail-choice .cv-mail-option { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 100%; min-height: 52px; margin: 9px 0; padding: 10px 12px; color: #eff2ec; background: #183631; border: 1px solid #4fd3b044; border-radius: 7px; text-decoration: none; font: 600 15px/1.4 "Readex Pro", sans-serif; text-align: center; }
+  #cv-mail-choice .cv-mail-option:first-of-type { background: #eff2ec; color: #102522; }
+  #cv-mail-choice .cv-mail-option:hover, #cv-mail-choice .cv-mail-option:focus-visible { outline: 2px solid #4fd3b0; outline-offset: 2px; }
+  #cv-mail-choice .cv-mail-cancel { display: block; margin: 10px auto 0; min-height: 44px; background: none; border: 0; color: #a8bcb5; cursor: pointer; font: inherit; }
 </style>
 </head>
 <body>
@@ -55,6 +67,36 @@
 </div>
 <a id="to-project" target="_blank" rel="noopener"></a>
 <i id="progress" aria-hidden="true"></i>
+
+<dialog id="cv-mail-choice" aria-labelledby="cv-mail-heading">
+  <h2 id="cv-mail-heading"><span lang="ar">طلب السيرة الذاتية</span><span lang="en">Request my CV</span></h2>
+  <p><span lang="ar">اختر طريقة إرسال طلبك.</span><span lang="en">Choose how to send your request.</span></p>
+  <a class="cv-mail-option" id="cv-outlook" href="https://outlook.office.com/mail/deeplink/compose?to=ibrahem.k.aluhydi%40gmail.com&amp;subject=CV%20Request%20-%20Ibrahem%20Allheadi" target="_blank" rel="noopener noreferrer"><span lang="ar">Outlook (Microsoft 365)</span><span lang="en">Outlook (Microsoft 365)</span></a>
+  <a class="cv-mail-option" id="cv-default-mail" href="mailto:ibrahem.k.aluhydi@gmail.com?subject=CV%20Request%20-%20Ibrahem%20Allheadi"><span lang="ar">تطبيق البريد الافتراضي</span><span lang="en">Default mail app</span></a>
+  <form method="dialog"><button class="cv-mail-cancel" type="submit"><span lang="ar">إلغاء</span><span lang="en">Cancel</span></button></form>
+</dialog>
+<script>
+(function () {
+  var button = document.getElementById('download');
+  var dialog = document.getElementById('cv-mail-choice');
+  if (!button || !dialog || typeof dialog.showModal !== 'function') return;
+  button.setAttribute('aria-haspopup', 'dialog');
+  button.setAttribute('aria-controls', dialog.id);
+  button.addEventListener('click', function (event) {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (!dialog.open) dialog.showModal();
+  }, true);
+  dialog.querySelectorAll('a.cv-mail-option').forEach(function (link) {
+    link.addEventListener('click', function () { if (dialog.open) dialog.close(); });
+  });
+  dialog.addEventListener('click', function (event) {
+    if (event.target !== dialog) return;
+    var r = dialog.getBoundingClientRect();
+    if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();
+  });
+})();
+</script>
 
 <script src="js/content.js?v=20261231-linkedin"></script>
 <script src="js/faces.js"></script>
