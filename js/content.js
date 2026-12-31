@@ -15,7 +15,7 @@ const CV_REQUEST = {
 
 const LINKS = {
   email: 'mailto:ibrahem.k.aluhydi@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/ibrahem-allheadi-fmva-4504751aa/',
+  linkedin: 'https://www.linkedin.com/in/ibrahem-allheadi-4504751aa/',
   project: 'https://br-market-intelligence.vercel.app/',
 };
 
