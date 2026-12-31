@@ -20,6 +20,7 @@
   html[lang="en"] #developer-credit [lang="en"] { display: inline; }
   #developer-email { display: block; margin-top: 3px; color: inherit; font: inherit; text-decoration: none; direction: ltr; unicode-bidi: isolate; overflow-wrap: anywhere; user-select: text; -webkit-user-select: text; }
   #developer-email:hover, #developer-email:focus-visible { text-decoration: underline; }
+  #to-email { display: none; }
   @media (max-height: 480px) { #developer-credit { margin-top: 3px; font-size: 10px; } }
 
   #cv-mail-choice:not([open]) { display: none; }
@@ -60,7 +61,7 @@
   </a>
   <p id="meta"></p>
   <nav>
-    <a id="to-email"></a>
+    <a id="to-email" hidden aria-hidden="true"></a>
     <a id="to-linkedin" target="_blank" rel="noopener"></a>
   </nav>
   <p id="developer-credit"><span lang="ar">تم التطوير بواسطة إبراهيم اللهيدي</span><span lang="en">Developed by Ibrahem Allheadi</span><a id="developer-email" href="mailto:ibrahem.k.aluhydi@gmail.com" dir="ltr">ibrahem.k.aluhydi@gmail.com</a></p>
