@@ -85,6 +85,18 @@
   button.addEventListener('click', function (event) {
     if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
+    // Keep the original language-specific subject and message body for both options.
+    var mailLink = button.getAttribute('href');
+    if (mailLink && mailLink.indexOf('mailto:') === 0) {
+      var mail = new URL(mailLink);
+      document.getElementById('cv-default-mail').setAttribute('href', mailLink);
+      var params = new URLSearchParams(mail.search);
+      var compose = 'https://outlook.office.com/mail/deeplink/compose?to=' + encodeURIComponent(decodeURIComponent(mail.pathname));
+      ['subject', 'body'].forEach(function (key) {
+        if (params.has(key)) compose += '&' + key + '=' + encodeURIComponent(params.get(key));
+      });
+      document.getElementById('cv-outlook').setAttribute('href', compose);
+    }
     if (!dialog.open) dialog.showModal();
   }, true);
   dialog.querySelectorAll('a.cv-mail-option').forEach(function (link) {
