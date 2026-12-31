@@ -85,6 +85,7 @@
   button.addEventListener('click', function (event) {
     if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
+    event.stopImmediatePropagation(); // Opening or cancelling the chooser isn't a departure.
     // Keep the original language-specific subject and message body for both options.
     var mailLink = button.getAttribute('href');
     if (mailLink && mailLink.indexOf('mailto:') === 0) {
